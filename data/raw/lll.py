@@ -21,7 +21,7 @@ for classe in dataset_path.iterdir():
                 except Exception:
                     images_corrompues.append(fichier)
 
-#print("Nombre d'images corrompues :", len(images_corrompues))
+print("Nombre d'images corrompues :", len(images_corrompues))
 
 
 
@@ -50,14 +50,14 @@ for classe in dataset_path.iterdir():
            
                    hashes[empreinte] = fichier
 
-#print("Nombre de doublons :", len(doublons))
+print("Nombre de doublons :", len(doublons))
 
-#print("\nListe des doublons :")
+print("\nListe des doublons :")
 
-#for doublon, original in doublons:
-   # print("Doublon :", doublon)
-    #print("Original :", original)
-    #print("-------------------")
+for doublon, original in doublons:
+    print("Doublon :", doublon)
+    print("Original :", original)
+    print("-------------------")
 
 from collections import Counter
 
